@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
       <url>
-        <loc>https://example.com/v0.80/</loc>
+        <loc>https://example.com/v0.81/</loc>
       </url>
       <url>
-        <loc>https://example.com/v0.80/foo/</loc>
+        <loc>https://example.com/v0.81/foo/</loc>
       </url>
       <url>
-        <loc>https://example.com/v0.80/bar/baz/</loc>
+        <loc>https://example.com/v0.81/bar/baz/</loc>
       </url>
 </urlset>
