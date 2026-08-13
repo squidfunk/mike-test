@@ -1,3 +1,7 @@
 site_name: My Docs
+site_url: https://example.com
 plugins:
   - mike
+theme:
+  features:
+    - navigation.instant
