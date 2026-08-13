@@ -3,4 +3,10 @@
       <url>
         <loc>https://example.com/v0.81/</loc>
       </url>
+      <url>
+        <loc>https://example.com/v0.81/foo/</loc>
+      </url>
+      <url>
+        <loc>https://example.com/v0.81/bar/baz/</loc>
+      </url>
 </urlset>
